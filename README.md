@@ -28,6 +28,17 @@ I care about clean structure, reusable components, performance and continuous le
 
 <div align="center">
 
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/Hoseinkhan1998/bot-office-app"><img src="https://github.com/Hoseinkhan1998/bot-office-app/raw/main/docs/media/work.gif" alt="Bot Office — AI agents working in a live 3D office" width="100%"></a></td>
+<td width="51%">
+<h3><a href="https://github.com/Hoseinkhan1998/bot-office-app">Bot Office ↗</a></h3>
+<p>Give your AI team a task and watch the project manager assign and review the work. A live 3D office shows who’s coding, testing or waiting for approval.</p>
+<sub>Windows · Electron · React · TypeScript · Three.js</sub>
+</td>
+</tr>
+</table>
+
 <a href="https://syntelos.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-syntelos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-syntelos-light.svg"><img alt="Syntelos" src="assets/project-syntelos-dark.svg" width="49%"></picture></a>
 <a href="https://app.snapcyte.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-snapcyte-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-snapcyte-light.svg"><img alt="Snapcyte" src="assets/project-snapcyte-dark.svg" width="49%"></picture></a>
 <br>
