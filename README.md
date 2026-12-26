@@ -16,9 +16,9 @@
 
 ## 👋 About
 
-I'm **Hosein**, a front-end developer with **4+ years** of experience building modern, responsive and user-focused web applications. I work across **Vue, Nuxt, Quasar, React and Next.js** with **TypeScript** and **Tailwind CSS**, and I love turning ideas and designs into polished interfaces that are a joy to use.
+I'm a **full-stack developer focused on frontend engineering** with **4+ years** of experience building web applications with Vue.js, React and TypeScript. At **Faranama**, I build real-time dashboards and reporting tools for Persian-speaking teams. At **CanGrow**, I developed shared components for a modular ERP system.
 
-I care about clean structure, reusable components, performance and continuous learning — and I use AI tools as a practical assistant while keeping engineering decisions thoughtful and intentional.
+My independent projects span the UI and database. I built **Syntelos** so teams can define their own task statuses and keep them in sync across Kanban boards, menus and filters. I also built **MazinShop**, a Persian storefront powered by Nuxt and Supabase.
 
 - 🏠 Working from home
 - 🌐 Portfolio: [hoseinmazinani.ir](https://hoseinmazinani.ir)
