@@ -45,7 +45,7 @@ I care about clean structure, reusable components, performance and continuous le
 <a href="https://mazzinshop.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-shop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-shop-light.svg"><img alt="MazinShop" src="assets/project-shop-dark.svg" width="49%"></picture></a>
 <a href="https://scales-of-history.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-history-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-history-light.svg"><img alt="Scales of History" src="assets/project-history-dark.svg" width="49%"></picture></a>
 <br>
-<a href="https://quasar-markaz-meli.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-markaz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-markaz-light.svg"><img alt="Markaz Meli Panel" src="assets/project-markaz-dark.svg" width="49%"></picture></a>
+<a href="https://bourseyar.perai.ir/login"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bourseyar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-bourseyar-light.svg"><img alt="BourseYar — Contributor · Persian stock market dashboard with filters and watchlists" src="assets/project-bourseyar-dark.svg" width="49%"></picture></a>
 <a href="https://hoseinmazinani.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-portfolio-light.svg"><img alt="Personal Portfolio" src="assets/project-portfolio-dark.svg" width="49%"></picture></a>
 
 </div>
